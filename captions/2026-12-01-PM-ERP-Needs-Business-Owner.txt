@@ -1,0 +1,24 @@
+**Your ERP needs a business owner, not just IT.**
+
+Most ERP projects that disappoint don't fail on software. They fail because nobody from the business owns the decisions.
+
+IT can install, configure and connect the system.
+
+But IT cannot decide how your sales, purchasing or month-end should work.
+
+**Why the owner must come from the business:**
+▶ **Process:** the owner decides how the process should run; IT makes the system follow it.
+▶ **Sign-off:** someone senior must approve the chart of accounts, approval limits and the reports management will use.
+▶ **Outcome:** with no owner, the team copies the old way of working into new, expensive software.
+
+The best owner is usually the person who feels the pain today: often the CFO or operations head.
+
+Give them time on the project, not just a title.
+
+✅ Name one business owner before you sign with an implementer.
+
+✅ Agree which decisions they can make without a committee.
+
+Agree or disagree?
+
+#ERP #Odoo #DigitalTransformation #CFO

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-02-AM-Participation-Exemption",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "CT Law Article 23 · Ministerial Decision No. 116 of 2023 · FTA Participation Exemption Guide",
+ "headline": [
+  "SELLING OR HOLDING",
+  "SHARES? THE EXEMPTION"
+ ],
+ "highlight": "HAS 5 TESTS",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Dividends and gains on a **Participating Interest** are exempt only if **all** tests are met."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Own 5% or more**, or paid **AED 4 million+** for the shares",
+    "**Hold for 12 months** without a break, or intend to",
+    "The company pays tax of **at least 9%** where it is resident",
+    "You get **5%+ of profits** and of liquidation proceeds",
+    "**No more than 50%** of its assets are shares that would fail these tests"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "dark"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-03-AM-Intercompany-Balances",
+ "format": "Checklist",
+ "pillar": "FINANCE",
+ "source": "Year-end close for UAE groups · CT Law Article 34 (arm's length)",
+ "headline": [
+  "GROUP COMPANIES?",
+  "AGREE INTERCOMPANY"
+ ],
+ "highlight": "BEFORE YEAR-END",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Both sides match:** what one company owes equals what the other is owed",
+    "Book **recharges and management fees** in the same month on both sides",
+    "Keep an **agreement and invoice** for every related-party charge",
+    "Price intra-group deals at **arm's length**, as Corporate Tax requires",
+    "**Settle old balances**, or write down why they stay"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "dark"
+}

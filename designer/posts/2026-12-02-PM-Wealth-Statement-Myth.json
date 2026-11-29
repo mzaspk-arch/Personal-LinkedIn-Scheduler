@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-02-PM-Wealth-Statement-Myth",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001, Sections 116 & 116A · amended up to 30 June 2026",
+ "headline": [
+  "FILING A RETURN?",
+  "THE WEALTH STATEMENT"
+ ],
+ "highlight": "IS NOT OPTIONAL",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Salaried people only need the return, not a wealth statement."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Every **resident individual** filing a return must attach a **wealth statement and reconciliation**",
+    "Include **foreign assets and liabilities**, and those of a **dependent spouse and minor children**",
+    "Found a mistake? **Revise it** before a notice under **section 122(9)**, within **5 years** of the due date"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "light",
+ "kicker": "116"
+}

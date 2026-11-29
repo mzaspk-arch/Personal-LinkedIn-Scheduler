@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-01-AM-Voluntary-Disclosure-10000",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "Tax Procedures Executive Regulation, Article 10 · Cabinet Decision No. 17 of 2026",
+ "headline": [
+  "FOUND A TAX ERROR?",
+  "THE NEXT RETURN"
+ ],
+ "highlight": "MAY NOT BE ENOUGH",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "We'll just fix any error in our next tax return."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Over AED 10,000** of tax underpaid: file a **Voluntary Disclosure** within **20 business days** of finding it",
+    "**AED 10,000 or less:** correct it in the **earliest return** that is not yet due",
+    "No return to correct it in? A **Voluntary Disclosure** is still due within **20 business days**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "block",
+ "theme": "light"
+}

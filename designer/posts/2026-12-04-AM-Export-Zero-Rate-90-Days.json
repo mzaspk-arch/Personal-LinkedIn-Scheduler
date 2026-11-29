@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-04-AM-Export-Zero-Rate-90-Days",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "VAT Executive Regulation · Article 30",
+ "headline": [
+  "EXPORTING GOODS?",
+  "0% VAT NEEDS"
+ ],
+ "highlight": "PROOF IN 90 DAYS",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Selling to an overseas customer is automatically 0% VAT."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Goods must **leave the GCC VAT states** within **90 days** of supply",
+    "Keep a **customs declaration** plus **commercial evidence**, e.g. an airway bill",
+    "Miss it and **5% VAT** is due"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "90 DAYS"
+}

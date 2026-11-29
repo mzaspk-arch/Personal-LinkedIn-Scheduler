@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-AM-CT-Late-Penalties",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Cabinet Decision No. 75 of 2023 · amended by Cabinet Decision No. 10 of 2024",
+ "headline": [
+  "CORPORATE TAX RETURN",
+  "LATE? THE PENALTY"
+ ],
+ "highlight": "GROWS EVERY MONTH",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Year ended **31 March 2026**? Return and payment are due by **31 December 2026**."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Late return:** AED 500 a month for the first 12 months",
+    "**From month 13:** AED 1,000 a month",
+    "**Late payment:** 14% a year, charged monthly on unpaid tax",
+    "**Incorrect return:** AED 500, unless corrected before the filing deadline"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "block",
+ "theme": "light"
+}

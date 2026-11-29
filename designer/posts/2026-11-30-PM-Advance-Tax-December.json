@@ -1,0 +1,26 @@
+{
+ "id": "2026-11-30-PM-Advance-Tax-December",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Section 147",
+ "headline": [
+  "ADVANCE TAX:",
+  "DECEMBER INSTALMENT"
+ ],
+ "highlight": "IS DUE THIS MONTH",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Individuals:** pay by **15 December** if latest assessed income (excluding salary and final-tax income) is **Rs 1 million+**",
+    "**Companies and AOPs:** pay by **25 December**",
+    "**Companies and AOPs** pay on **this quarter's turnover** at last year's tax-to-turnover ratio",
+    "Tax likely to be higher? **File an estimate by 25 December** and pay **50%** of it",
+    "Expect lower tax? You may file a **lower estimate** before the last instalment"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "dark"
+}

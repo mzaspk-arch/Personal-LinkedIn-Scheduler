@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-04-PM-Who-Must-File-Pakistan",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001, Section 114(1) · amended up to 30 June 2026",
+ "headline": [
+  "LOW INCOME?",
+  "YOU MAY STILL"
+ ],
+ "highlight": "HAVE TO FILE A RETURN",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "You must file, whatever your taxable income, if:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "You own a **car above 1000cc**",
+    "You hold a **National Tax Number (NTN)**",
+    "Your **commercial or industrial electricity bill** is over **Rs 500,000** a year",
+    "You are a member of a **chamber, trade body or professional body**",
+    "Your income is taxed under **final tax** rules"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "light"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-03-PM-Go-Live-On-The-1st",
+ "format": "HotTake",
+ "pillar": "ERP",
+ "source": "ERP projects for SME owners · Choosing a go-live date",
+ "headline": [
+  "GO LIVE ON THE 1ST",
+  "OF A MONTH,"
+ ],
+ "highlight": "NEVER MID-MONTH",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Opening balances come from a **closed month**, not a moving target",
+    "Monthly reports and tax periods come from **one system**, not two halves",
+    "Your team reconciles **one cut-off**, not half a month in each system"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "block",
+ "theme": "dark"
+}

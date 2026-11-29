@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-01-PM-ERP-Needs-Business-Owner",
+ "format": "HotTake",
+ "pillar": "ERP",
+ "source": "ERP projects for SME owners · Who leads the project",
+ "headline": [
+  "YOUR ERP NEEDS",
+  "A BUSINESS OWNER,"
+ ],
+ "highlight": "NOT JUST IT",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "The owner decides **how the process runs**; IT makes the system follow it",
+    "Someone must **sign off** accounts, approvals and reports",
+    "No owner? You just **rebuild the old system**"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "OPINION"
+}

@@ -1,0 +1,24 @@
+**Go live on the 1st of a month, never mid-month.**
+
+When a new ERP or accounting system is ready, the temptation is to switch on immediately.
+
+I think the go-live date matters more than most owners expect.
+
+**Three reasons to start on the 1st:**
+▶ **Opening balances:** they come from a closed and reconciled month, not a moving target.
+▶ **Reports:** each month's management accounts and tax periods come from one system, not two halves.
+▶ **Reconciliation:** your team reconciles one cut-off, not half a month in each system.
+
+A mid-month start means stitching two systems together for every report that month.
+
+That work lands on the finance team in the busiest weeks of the project.
+
+If the system is ready on the 12th, use the remaining days for training and a final test with real data.
+
+✅ Plan the go-live for the first day of a month, after closing the old system.
+
+✅ Lock the old system for new entries once opening balances are loaded.
+
+Agree or disagree?
+
+#ERP #Odoo #DigitalTransformation #CFO

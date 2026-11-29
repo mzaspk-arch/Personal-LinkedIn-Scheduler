@@ -1,0 +1,29 @@
+{
+ "id": "2026-11-30-AM-Freelancer-CT-1-Million",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "Cabinet Decision No. 49 of 2023 · FTA Guide CTGTNP1",
+ "headline": [
+  "FREELANCER IN THE UAE?",
+  "CORPORATE TAX STARTS"
+ ],
+ "highlight": "ABOVE AED 1 MILLION",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Corporate Tax is only for companies, not individuals."
+  },
+  {
+   "type": "list",
+   "items": [
+    "It applies to your **business turnover** once it passes **AED 1 million** in a calendar year",
+    "**Salary, personal investments and private rental income** don't count, at any amount",
+    "Above the threshold: **register, file and pay**: **0%** up to AED 375,000 of taxable income, **9%** above"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "1M"
+}

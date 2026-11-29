@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-05-PM-Bank-Feeds-Myth",
+ "format": "MythVsFact",
+ "pillar": "DIGITAL TRANSFORMATION",
+ "source": "Accounting automation for SME owners · Bank feeds",
+ "headline": [
+  "BANK FEED ON?",
+  "YOUR BOOKS ARE"
+ ],
+ "highlight": "NOT RECONCILED",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "A connected bank feed means reconciliation is done."
+  },
+  {
+   "type": "list",
+   "items": [
+    "A feed only **imports lines**; each needs a **matching entry**",
+    "Set **matching rules** for rent, salaries and bank charges",
+    "Clear **unmatched lines** weekly; sign off at **month-end**"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "MATCH"
+}
