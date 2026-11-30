@@ -133,3 +133,4 @@
 | 2026-11-30 MORN | 2026-11-30-MORN-RD-Credit-Conditions.png | https://www.linkedin.com/feed/update/urn:li:share:7533023425079148544/ |
 | 2026-11-30 AM | 2026-11-30-AM-Freelancer-CT-1-Million.png | https://www.linkedin.com/feed/update/urn:li:share:7533052773593169920/ |
 | 2026-11-30 SPECIAL | 2026-11-30-SPECIAL-Commemoration-Day.png | https://www.linkedin.com/feed/update/urn:li:share:7533057573248442368/ |
+| 2026-11-30 NEWS | 2026-11-30-NEWS-FBR-Faceless-Income-Tax-Appeals.png | https://www.linkedin.com/feed/update/urn:li:share:7533103583806967808/ |
