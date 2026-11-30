@@ -1,0 +1,16 @@
+{
+ "id": "2026-11-30-SPECIAL-Commemoration-Day",
+ "format": "HotTake",
+ "pillar": "UAE • COMMEMORATION DAY",
+ "source": "30 November · Yawm Al Shaheed",
+ "headline": ["TODAY THE UAE", "HONOURS ITS"],
+ "highlight": "MARTYRS",
+ "blocks": [
+  {"type": "text", "text": "On **Commemoration Day** we remember the sons of the UAE who gave their lives so this country could stay safe, united and free."},
+  {"type": "text", "text": "Everything we build here, every business, every job, every future, stands on that sacrifice."},
+  {"type": "closing", "text": "May they rest in peace, and may the UAE always remain safe."}
+ ],
+ "disclaimer": false,
+ "layout": "block",
+ "theme": "light"
+}
