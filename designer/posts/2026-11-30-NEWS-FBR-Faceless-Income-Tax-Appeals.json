@@ -1,0 +1,30 @@
+{
+ "id": "2026-11-30-NEWS-FBR-Faceless-Income-Tax-Appeals",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Just released · FBR S.R.O. 2276(I)/2026 · 24 Nov 2026",
+ "headline": [
+  "YOUR INCOME TAX",
+  "APPEAL IS GOING"
+ ],
+ "highlight": "FACELESS",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**S.R.O. 2276(I)/2026** adds **Faceless Appeals** to the Income Tax Rules. Start date: **to be notified**."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Scope:** s.127 appeals processed through the Center",
+    "**Filing:** online, randomly allocated by the system",
+    "**Anonymous:** Commissioner (Appeals) never named",
+    "**Hearings:** video only, or written submissions",
+    "**Orders:** carry a DIN for any Tribunal appeal"
+   ]
+  }
+ ],
+ "layout": "classic",
+ "theme": "dark",
+ "disclaimer": true
+}
