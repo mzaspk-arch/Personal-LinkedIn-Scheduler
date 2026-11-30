@@ -131,3 +131,4 @@
 | 2026-11-28 PM | 2026-11-28-PM-Reports-Before-Software.png | https://www.linkedin.com/feed/update/urn:li:share:7532426630061936640/ |
 | 2026-11-28 NEWS | 2026-11-28-NEWS-UAE-CT-Loss-Transfer-Ownership.png | https://www.linkedin.com/feed/update/urn:li:share:7532484631078563840/ |
 | 2026-11-30 MORN | 2026-11-30-MORN-RD-Credit-Conditions.png | https://www.linkedin.com/feed/update/urn:li:share:7533023425079148544/ |
+| 2026-11-30 AM | 2026-11-30-AM-Freelancer-CT-1-Million.png | https://www.linkedin.com/feed/update/urn:li:share:7533052773593169920/ |
