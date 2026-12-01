@@ -136,3 +136,4 @@
 | 2026-11-30 NEWS | 2026-11-30-NEWS-FBR-Faceless-Income-Tax-Appeals.png | https://www.linkedin.com/feed/update/urn:li:share:7533103583806967808/ |
 | 2026-11-30 PM | 2026-11-30-PM-Advance-Tax-December.png | https://www.linkedin.com/feed/update/urn:li:share:7533151588773675009/ |
 | 2026-12-01 MORN | 2026-12-01-MORN-Deemed-Supply-Valuation.png | https://www.linkedin.com/feed/update/urn:li:share:7533385523193606144/ |
+| 2026-12-01 AM | 2026-12-01-AM-Voluntary-Disclosure-10000.png | https://www.linkedin.com/feed/update/urn:li:share:7533423395263180800/ |
