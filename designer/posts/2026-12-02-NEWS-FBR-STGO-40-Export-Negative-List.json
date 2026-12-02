@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-02-NEWS-FBR-STGO-40-Export-Negative-List",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Just released · FBR STGO No. 40 of 2026 · 30 Nov 2026",
+ "headline": [
+  "79 MORE HS CODES",
+  "ON THE EXPORT"
+ ],
+ "highlight": "NEGATIVE LIST",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**STGO No. 40 of 2026** adds **S.No. 718–796** to the negative list of STGO 09/2023. In force **immediately**."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Who:** textile, carpet, leather, surgical and sports goods manufacturers",
+    "**Rule:** no input tax adjustment or refund if the goods are not related to your business",
+    "**Added:** paints, fertilisers, steel structures, hand tools, batteries, machinery",
+    "**Hardship:** refer genuine cases to your Commissioner IR"
+   ]
+  }
+ ],
+ "layout": "ghost",
+ "kicker": "79",
+ "theme": "light",
+ "disclaimer": true
+}
