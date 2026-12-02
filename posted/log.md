@@ -139,3 +139,4 @@
 | 2026-12-01 AM | 2026-12-01-AM-Voluntary-Disclosure-10000.png | https://www.linkedin.com/feed/update/urn:li:share:7533423395263180800/ |
 | 2026-12-01 PM | 2026-12-01-PM-ERP-Needs-Business-Owner.png | https://www.linkedin.com/feed/update/urn:li:share:7533513823161556992/ |
 | 2026-12-02 AM | 2026-12-02-AM-Participation-Exemption.png | https://www.linkedin.com/feed/update/urn:li:share:7533785761398214657/ |
+| 2026-12-02 NEWS | 2026-12-02-NEWS-FBR-STGO-40-Export-Negative-List.png | https://www.linkedin.com/feed/update/urn:li:share:7533829701035827200/ |
