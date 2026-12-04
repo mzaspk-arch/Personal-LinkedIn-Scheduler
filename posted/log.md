@@ -145,3 +145,4 @@
 | 2026-12-03 PM | 2026-12-03-PM-Go-Live-On-The-1st.png | https://www.linkedin.com/feed/update/urn:li:share:7534238704454754306/ |
 | 2026-12-04 MORN | 2026-12-04-MORN-Investment-Property-Depreciation.png | https://www.linkedin.com/feed/update/urn:li:share:7534472624987533312/ |
 | 2026-12-04 AM | 2026-12-04-AM-Export-Zero-Rate-90-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7534510400147689472/ |
+| 2026-12-04 PM | 2026-12-04-PM-Who-Must-File-Pakistan.png | https://www.linkedin.com/feed/update/urn:li:share:7534601010808537088/ |
