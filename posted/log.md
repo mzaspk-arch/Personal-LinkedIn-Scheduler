@@ -143,3 +143,4 @@
 | 2026-12-02 PM | 2026-12-02-PM-Wealth-Statement-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7533876225564610561/ |
 | 2026-12-03 AM | 2026-12-03-AM-Intercompany-Balances.png | https://www.linkedin.com/feed/update/urn:li:share:7534148222911410176/ |
 | 2026-12-03 PM | 2026-12-03-PM-Go-Live-On-The-1st.png | https://www.linkedin.com/feed/update/urn:li:share:7534238704454754306/ |
+| 2026-12-04 MORN | 2026-12-04-MORN-Investment-Property-Depreciation.png | https://www.linkedin.com/feed/update/urn:li:share:7534472624987533312/ |
