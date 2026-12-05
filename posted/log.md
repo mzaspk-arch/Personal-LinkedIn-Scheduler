@@ -146,3 +146,4 @@
 | 2026-12-04 MORN | 2026-12-04-MORN-Investment-Property-Depreciation.png | https://www.linkedin.com/feed/update/urn:li:share:7534472624987533312/ |
 | 2026-12-04 AM | 2026-12-04-AM-Export-Zero-Rate-90-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7534510400147689472/ |
 | 2026-12-04 PM | 2026-12-04-PM-Who-Must-File-Pakistan.png | https://www.linkedin.com/feed/update/urn:li:share:7534601010808537088/ |
+| 2026-12-05 MORN | 2026-12-05-MORN-GCC-Tax-Landscape.png | https://www.linkedin.com/feed/update/urn:li:share:7534835075939631104/ |
