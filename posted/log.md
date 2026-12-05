@@ -147,3 +147,4 @@
 | 2026-12-04 AM | 2026-12-04-AM-Export-Zero-Rate-90-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7534510400147689472/ |
 | 2026-12-04 PM | 2026-12-04-PM-Who-Must-File-Pakistan.png | https://www.linkedin.com/feed/update/urn:li:share:7534601010808537088/ |
 | 2026-12-05 MORN | 2026-12-05-MORN-GCC-Tax-Landscape.png | https://www.linkedin.com/feed/update/urn:li:share:7534835075939631104/ |
+| 2026-12-05 AM | 2026-12-05-AM-CT-Late-Penalties.png | https://www.linkedin.com/feed/update/urn:li:share:7534872756304191488/ |
