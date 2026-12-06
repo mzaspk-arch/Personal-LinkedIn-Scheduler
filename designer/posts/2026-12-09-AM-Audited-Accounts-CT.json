@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-09-AM-Audited-Accounts-CT",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Ministerial Decision No. 84 of 2025 · Tax periods from 1 January 2025",
+ "headline": [
+  "CORPORATE TAX:",
+  "WHO MUST HAVE"
+ ],
+ "highlight": "AUDITED ACCOUNTS?",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Revenue over AED 50 million** in the period",
+    "**Qualifying Free Zone Persons:** any revenue",
+    "**Tax groups:** special purpose accounts",
+    "**Non-residents:** count only UAE PE revenue"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Book your **auditor** before the year closes, not after."
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "dark"
+}

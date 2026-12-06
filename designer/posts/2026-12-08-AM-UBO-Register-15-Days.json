@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-08-AM-UBO-Register-15-Days",
+ "format": "Checklist",
+ "pillar": "FINANCE",
+ "source": "Cabinet Decision No. 109 of 2023 · Beneficial owner procedures",
+ "headline": [
+  "NEW OWNER?",
+  "UPDATE RECORDS"
+ ],
+ "highlight": "WITHIN 15 DAYS",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Who counts:** **25%**+ of shares or votes",
+    "**Update** both registers in **15 days**",
+    "**Notify the Registrar** within **15 days**"
+   ]
+  }
+ ],
+ "disclaimer": "General information, not legal advice.",
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "15 DAYS"
+}

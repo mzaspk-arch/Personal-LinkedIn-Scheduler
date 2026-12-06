@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-12-AM-VAT-Return-28-Days",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Federal Tax Authority · Filing VAT returns and making payments",
+ "headline": [
+  "VAT PERIOD ENDED",
+  "30 NOVEMBER?"
+ ],
+ "highlight": "FILE BY 28 DEC",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Match sales** to your ledger and bank",
+    "**Input VAT:** claim only with a tax invoice",
+    "**Pay early** so funds land on time"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "28 DAYS"
+}

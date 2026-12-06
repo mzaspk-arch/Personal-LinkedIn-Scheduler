@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-10-PM-SaaS-Seat-Audit",
+ "format": "Checklist",
+ "pillar": "SAAS",
+ "source": "SaaS cost control for SME owners · Licence review",
+ "headline": [
+  "PAYING FOR SAAS",
+  "SEATS NOBODY"
+ ],
+ "highlight": "LOGS INTO?",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**List** each tool, owner and renewal date",
+    "**Check last login**; remove leavers first",
+    "**Downgrade** plans with unused features",
+    "**Diarise** each renewal a month ahead"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "SEATS"
+}

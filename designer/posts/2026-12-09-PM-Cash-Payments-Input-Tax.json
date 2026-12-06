@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-09-PM-Cash-Payments-Input-Tax",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Sales Tax Act 1990 · Section 73 (FBR text updated to 2025-26)",
+ "headline": [
+  "PAID YOUR SUPPLIER",
+  "IN CASH? YOU MAY"
+ ],
+ "highlight": "LOSE THE INPUT TAX",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Input tax is safe as long as we hold the invoice."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Over **Rs 50,000** to one supplier in a tax period? Pay **through the bank**, not cash",
+    "Pay **from your business account** into **theirs**",
+    "Buying on credit? Pay by bank within **180 days** of the invoice"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "dark"
+}

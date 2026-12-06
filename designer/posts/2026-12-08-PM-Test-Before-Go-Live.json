@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-08-PM-Test-Before-Go-Live",
+ "format": "HotTake",
+ "pillar": "ERP",
+ "source": "ERP implementation for SME owners · User acceptance testing",
+ "headline": [
+  "DEMOS SELL ERP.",
+  "YOUR OWN DATA"
+ ],
+ "highlight": "PROVES IT WORKS",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "A demo hides your **messy exceptions**",
+    "Run **one full month** of real data first",
+    "Let **the users** sign off, not just IT"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "ghost",
+ "theme": "light",
+ "kicker": "TEST"
+}

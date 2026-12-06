@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-07-AM-Tax-Invoice-Myth",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "VAT Executive Regulation · Article 59 (Cabinet Decision No. 52 of 2017, as amended)",
+ "headline": [
+  "VAT ON THE BILL",
+  "DOESN'T MAKE IT A"
+ ],
+ "highlight": "TAX INVOICE",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Any invoice that shows VAT lets us recover it."
+  },
+  {
+   "type": "list",
+   "items": [
+    "It must say **Tax Invoice** and show the supplier's **TRN**",
+    "Registered buyer over **AED 10,000**? Add **their TRN**",
+    "VAT **in AED**, with the **exchange rate** if converted"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "dark"
+}

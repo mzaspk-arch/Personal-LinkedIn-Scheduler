@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-12-PM-AI-Bookkeeping-Myth",
+ "format": "MythVsFact",
+ "pillar": "DIGITAL TRANSFORMATION",
+ "source": "AI in accounting for SME owners",
+ "headline": [
+  "AI CAN SORT",
+  "YOUR BOOKS."
+ ],
+ "highlight": "PEOPLE APPROVE",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "AI can run our bookkeeping on its own."
+  },
+  {
+   "type": "list",
+   "items": [
+    "AI **suggests**; a person **approves** postings",
+    "Keep an **audit trail** of every change",
+    "Review **exceptions** every week"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "ghost",
+ "theme": "light",
+ "kicker": "AI"
+}

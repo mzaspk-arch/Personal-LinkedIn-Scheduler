@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-07-PM-Sales-Tax-November",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "FBR sales tax due dates · Sales Tax Act 1990, sections 2(9) and 8B",
+ "headline": [
+  "NOVEMBER SALES TAX:",
+  "PAY BY 15 DEC,"
+ ],
+ "highlight": "FILE BY 18 DEC",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Monthly filers have **two dates** and two different steps."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Payment:** deposit tax by **15 December**",
+    "**Return:** e-file in IRIS by **18 December**",
+    "**Input cap:** up to **90%** of output tax",
+    "**Cash:** keep **10%** of output tax ready"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "light"
+}

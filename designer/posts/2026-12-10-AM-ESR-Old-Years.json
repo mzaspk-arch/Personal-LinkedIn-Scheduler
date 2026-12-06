@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-10-AM-ESR-Old-Years",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "Cabinet Decision No. 98 of 2024 · Ministry of Finance, 14 October 2024",
+ "headline": [
+  "ESR REPORTING ENDED,",
+  "BUT OLD YEARS"
+ ],
+ "highlight": "STILL COUNT",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "ESR is gone, so we can ignore it."
+  },
+  {
+   "type": "list",
+   "items": [
+    "No ESR notification or report for years **ending after 31 Dec 2022**",
+    "**Earlier years** remain your responsibility",
+    "Answer **FTA requests** and settle any **penalties** imposed"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "2022"
+}

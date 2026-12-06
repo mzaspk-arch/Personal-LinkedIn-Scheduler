@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-11-PM-Supplier-Filing-Risk",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "S.R.O. 350(I)/2024 dated 7 March 2024 · Sales Tax Rules 2006",
+ "headline": [
+  "SUPPLIER DIDN'T FILE?",
+  "YOUR INPUT TAX"
+ ],
+ "highlight": "IS AT RISK",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Your return stays **provisional** until your supplier files for the same period."
+  },
+  {
+   "type": "list",
+   "items": [
+    "If they don't, **IRIS recomputes** your tax without their invoices",
+    "Check suppliers on the **ATL** before buying",
+    "Chase late suppliers **before month-end**, when the window closes"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "light"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-11-AM-Receivables-Hot-Take",
+ "format": "HotTake",
+ "pillar": "FINANCE",
+ "source": "CFO practice for UAE SMEs · Working capital",
+ "headline": [
+  "EVERY OVERDUE INVOICE",
+  "IS A FREE LOAN"
+ ],
+ "highlight": "TO YOUR CUSTOMER",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Agree **payment terms** at the quote stage",
+    "Review **aged receivables weekly**, not at month-end",
+    "Call a few days **before** the due date, not after it"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "block",
+ "theme": "dark"
+}

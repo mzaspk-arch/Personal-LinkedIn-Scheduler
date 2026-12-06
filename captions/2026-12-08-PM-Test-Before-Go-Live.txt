@@ -1,0 +1,24 @@
+**Demos sell ERP. Your own data proves it works.**
+
+A sales demo always runs smoothly.
+
+It uses clean sample data, simple products and perfect customers.
+
+Your business has partial deliveries, credit notes, advance payments and the customer who always pays in three instalments.
+
+**Why I insist on user testing before go-live:**
+▶ **A demo hides your exceptions.** Testing with real transactions shows where the system, or your process, breaks.
+▶ **One full month tells the truth.** Run sales, purchases, payroll, bank and month-end close for a real month before you switch.
+▶ **Users must sign off.** The people who raise invoices and pay suppliers should approve the system, not only IT or the vendor.
+
+Skipping this step does not save time.
+
+It moves the testing into your first live month, when mistakes reach customers and tax returns.
+
+✅ Pick your most awkward real transactions and run them in the test system.
+
+✅ Do not set a go-live date until the finance team has signed off.
+
+Agree or disagree?
+
+#ERP #Odoo #DigitalTransformation #SaaS

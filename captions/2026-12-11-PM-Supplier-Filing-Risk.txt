@@ -1,0 +1,24 @@
+**Supplier didn't file? Your input tax is at risk.**
+
+In Pakistan, your input tax does not depend only on the invoice you hold.
+
+It also depends on your supplier filing their own sales tax return.
+
+Under S.R.O. 350(I)/2024 (7 March 2024), which amended the Sales Tax Rules 2006:
+▶ **Provisional return:** your return is treated as provisional until your supplier files for the same tax period.
+▶ **The window:** the supplier has until the last day of the month in which the filing due date falls.
+▶ **The result:** if the supplier still does not file, IRIS recomputes your liability without that supplier's invoices.
+
+So a supplier's late or missing return can turn your input tax into tax payable.
+
+✅ Check new and regular suppliers on FBR's Active Taxpayers List (Sales Tax) before you buy.
+
+✅ After each filing date, check which suppliers have not filed and chase them before month-end.
+
+Source: https://download1.fbr.gov.pk/SROs/2024371832221481SRO35007-03-2024.pdf
+
+Have you ever lost input tax because a supplier did not file?
+
+General information, not tax advice.
+
+#PakistanTax #FBR #SMEsPakistan #PakistanBusiness
