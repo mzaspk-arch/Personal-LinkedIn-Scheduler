@@ -151,3 +151,4 @@
 | 2026-12-05 PM | 2026-12-05-PM-Bank-Feeds-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7534963342314999808/ |
 | 2026-12-07 MORN | 2026-12-07-MORN-90-Day-VAT-Plan.png | https://www.linkedin.com/feed/update/urn:li:share:7535559816673628160/ |
 | 2026-12-07 AM | 2026-12-07-AM-Tax-Invoice-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7535597644874936320/ |
+| 2026-12-07 PM | 2026-12-07-PM-Sales-Tax-November.png | https://www.linkedin.com/feed/update/urn:li:share:7535688283352117248/ |
