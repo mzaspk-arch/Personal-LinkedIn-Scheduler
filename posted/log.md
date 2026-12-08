@@ -153,3 +153,4 @@
 | 2026-12-07 AM | 2026-12-07-AM-Tax-Invoice-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7535597644874936320/ |
 | 2026-12-07 PM | 2026-12-07-PM-Sales-Tax-November.png | https://www.linkedin.com/feed/update/urn:li:share:7535688283352117248/ |
 | 2026-12-08 AM | 2026-12-08-AM-UBO-Register-15-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7535959939563806721/ |
+| 2026-12-08 PM | 2026-12-08-PM-Test-Before-Go-Live.png | https://www.linkedin.com/feed/update/urn:li:share:7536050609507131392/ |
