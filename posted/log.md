@@ -156,3 +156,4 @@
 | 2026-12-08 PM | 2026-12-08-PM-Test-Before-Go-Live.png | https://www.linkedin.com/feed/update/urn:li:share:7536050609507131392/ |
 | 2026-12-09 MORN | 2026-12-09-MORN-QFZP-Distribution-AUP.png | https://www.linkedin.com/feed/update/urn:li:share:7536284577686835200/ |
 | 2026-12-09 AM | 2026-12-09-AM-Audited-Accounts-CT.png | https://www.linkedin.com/feed/update/urn:li:share:7536322301223460864/ |
+| 2026-12-09 PM | 2026-12-09-PM-Cash-Payments-Input-Tax.png | https://www.linkedin.com/feed/update/urn:li:share:7536412908012957696/ |
