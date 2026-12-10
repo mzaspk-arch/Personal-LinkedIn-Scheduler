@@ -159,3 +159,4 @@
 | 2026-12-09 PM | 2026-12-09-PM-Cash-Payments-Input-Tax.png | https://www.linkedin.com/feed/update/urn:li:share:7536412908012957696/ |
 | 2026-12-10 MORN | 2026-12-10-MORN-Pillar-Two-Filing.png | https://www.linkedin.com/feed/update/urn:li:share:7536646963858055168/ |
 | 2026-12-10 AM | 2026-12-10-AM-ESR-Old-Years.png | https://www.linkedin.com/feed/update/urn:li:share:7536684720835862528/ |
+| 2026-12-10 PM | 2026-12-10-PM-SaaS-Seat-Audit.png | https://www.linkedin.com/feed/update/urn:li:share:7536775271446749184/ |
