@@ -161,3 +161,4 @@
 | 2026-12-10 AM | 2026-12-10-AM-ESR-Old-Years.png | https://www.linkedin.com/feed/update/urn:li:share:7536684720835862528/ |
 | 2026-12-10 PM | 2026-12-10-PM-SaaS-Seat-Audit.png | https://www.linkedin.com/feed/update/urn:li:share:7536775271446749184/ |
 | 2026-12-11 MORN | 2026-12-11-MORN-Carve-Out-Shrinks.png | https://www.linkedin.com/feed/update/urn:li:share:7537009411534315520/ |
+| 2026-12-11 AM | 2026-12-11-AM-Receivables-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7537047116855107584/ |
