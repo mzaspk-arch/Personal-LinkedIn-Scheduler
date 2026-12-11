@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-11-NEWS-UAE-Tax-Procedures-Amendment",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Just released · Decree-Law on Tax Procedures · 11 Dec 2026",
+ "headline": [
+  "UAE TAX LAW",
+  "CHANGE: PAY ARREARS"
+ ],
+ "highlight": "IN 5 BUSINESS DAYS",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Tax Procedures amendments, in force since **10 Nov 2026**."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Unpaid tax:** pay within **5 business days** of an FTA decision",
+    "**Overpaid?** Voluntary Disclosure now fixes it",
+    "**Estimated assessment:** FTA amends it for new info within **6 months**",
+    "**Audits:** late documents accepted on reasonable grounds"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Clear overdue balances now."
+  }
+ ],
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "10 NOV",
+ "disclaimer": true
+}
