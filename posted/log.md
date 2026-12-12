@@ -166,3 +166,4 @@
 | 2026-12-11 NEWS | 2026-12-11-NEWS-UAE-Tax-Procedures-Amendment.png | https://www.linkedin.com/feed/update/urn:li:share:7537195441323638784/ |
 | 2026-12-12 MORN | 2026-12-12-MORN-Three-Top-up-Rules.png | https://www.linkedin.com/feed/update/urn:li:share:7537371766655152128/ |
 | 2026-12-12 AM | 2026-12-12-AM-VAT-Return-28-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7537409459137122304/ |
+| 2026-12-12 PM | 2026-12-12-PM-AI-Bookkeeping-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7537500100755922944/ |
