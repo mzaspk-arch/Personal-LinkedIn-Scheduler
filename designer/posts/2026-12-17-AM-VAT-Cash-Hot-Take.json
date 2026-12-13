@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-17-AM-VAT-Cash-Hot-Take",
+ "format": "HotTake",
+ "pillar": "FINANCE",
+ "source": "CFO practice for UAE SMEs · VAT and cash",
+ "headline": [
+  "THE VAT YOU",
+  "COLLECT IS NOT"
+ ],
+ "highlight": "YOUR MONEY",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Move the **VAT part** of receipts weekly",
+    "Your balance shows **real** cash",
+    "No **cash crisis** at return time"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "OPINION"
+}

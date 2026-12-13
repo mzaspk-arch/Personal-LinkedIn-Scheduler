@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-16-PM-Overseas-Residency-Myth",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Section 82 (resident individual)",
+ "headline": [
+  "LIVING ABROAD",
+  "DOES NOT MAKE YOU"
+ ],
+ "highlight": "NON-RESIDENT",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "I live abroad, so I am a non-resident."
+  },
+  {
+   "type": "lead",
+   "text": "You are resident if you spend"
+  },
+  {
+   "type": "list",
+   "items": [
+    "**183 days** in Pakistan in a tax year",
+    "Or **120 days**, plus **365 days** in the prior 4 years",
+    "Tax year: **1 July to 30 June**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "dark"
+}

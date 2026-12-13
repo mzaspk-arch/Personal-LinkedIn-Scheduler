@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-14-PM-Donation-Tax-Credit",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Section 61 (charitable donations)",
+ "headline": [
+  "DONATING THIS",
+  "DECEMBER?"
+ ],
+ "highlight": "CLAIM THE TAX CREDIT",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Any donation cuts my tax bill."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Give only to **approved** recipients",
+    "Pay by **crossed cheque**, not cash",
+    "Capped at **30%** of taxable income (companies **20%**)"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "dark"
+}

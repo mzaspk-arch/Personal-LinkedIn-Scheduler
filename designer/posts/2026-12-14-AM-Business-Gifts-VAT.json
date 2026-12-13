@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-14-AM-Business-Gifts-VAT",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "VAT Executive Regulation (Cabinet Decision No. 52 of 2017) · Article 5",
+ "headline": [
+  "YEAR-END GIFTS FOR",
+  "CLIENTS AND STAFF?"
+ ],
+ "highlight": "WATCH AED 500",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Free gifts can count as a **deemed supply** for VAT."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Track gifts** per recipient in a register",
+    "Keep each recipient within **AED 500** in 12 months",
+    "**Over the limit?** Check output VAT on the gift"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "light"
+}

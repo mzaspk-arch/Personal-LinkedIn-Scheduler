@@ -1,0 +1,22 @@
+**A dashboard nobody acts on is decoration.**
+
+Here is my view: most SME dashboards are built to impress, not to decide.
+
+Dozens of charts, colours and filters, and nobody changes anything on Monday morning.
+
+**What makes a dashboard useful:**
+▶ **Few numbers:** pick the handful of numbers that actually drive decisions, such as cash, receivables and margin.
+▶ **One owner each:** every number has one person responsible for explaining it and moving it.
+▶ **Weekly review:** look at them every week, and leave the meeting with actions, not just observations.
+
+A spreadsheet reviewed every week beats a beautiful BI tool nobody opens.
+
+Software can show you the numbers. Only a routine makes people act on them.
+
+✅ Write down the five decisions you make most often.
+
+✅ Keep only the numbers that feed those decisions.
+
+Agree or disagree?
+
+#DigitalTransformation #CFO #Entrepreneurship #Automation

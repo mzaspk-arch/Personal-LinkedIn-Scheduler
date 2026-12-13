@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-19-AM-No-Profit-Still-File",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "FTA press release · 24 September 2025 · Corporate Tax returns",
+ "headline": [
+  "NO PROFIT?",
+  "YOU STILL FILE"
+ ],
+ "highlight": "A CT RETURN",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "No income means no Corporate Tax return."
+  },
+  {
+   "type": "list",
+   "items": [
+    "All taxable persons file, **any** income",
+    "Due within **9 months** of the tax period end",
+    "Exempt persons **required to register** file too"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "dark"
+}

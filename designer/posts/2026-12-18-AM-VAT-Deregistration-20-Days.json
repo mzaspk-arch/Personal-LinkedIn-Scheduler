@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-18-AM-VAT-Deregistration-20-Days",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "VAT Executive Regulation · Article 14 (FTA consolidated text, 2026)",
+ "headline": [
+  "CLOSING YOUR",
+  "BUSINESS? YOU HAVE"
+ ],
+ "highlight": "20 BUSINESS DAYS",
+ "blocks": [
+  {
+   "type": "lead",
+   "text": "Apply to cancel VAT if"
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Stopped** supplies, none due in 12 months",
+    "Or supplies under **AED 187,500** in 12 months",
+    "Keep filing returns until the FTA **approves**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "block",
+ "theme": "dark"
+}

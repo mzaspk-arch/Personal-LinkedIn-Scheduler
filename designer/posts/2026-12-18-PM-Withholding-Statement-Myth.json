@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-18-PM-Withholding-Statement-Myth",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Section 165 (withholding statements)",
+ "headline": [
+  "DEDUCTED TAX?",
+  "YOU STILL MUST"
+ ],
+ "highlight": "FILE BY 20 JAN",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Tax deposited, job done."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Oct–Dec statement: **20 January**",
+    "Check each **NTN or CNIC**",
+    "Late? **Penalty** risk"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "edge",
+ "theme": "light",
+ "kicker": "20 JAN"
+}

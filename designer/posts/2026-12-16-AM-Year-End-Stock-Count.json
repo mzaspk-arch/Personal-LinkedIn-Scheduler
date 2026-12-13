@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-16-AM-Year-End-Stock-Count",
+ "format": "Checklist",
+ "pillar": "FINANCE",
+ "source": "Year-end closing for UAE SMEs · Inventory",
+ "headline": [
+  "31 DECEMBER YEAR-END?",
+  "COUNT YOUR STOCK"
+ ],
+ "highlight": "BEFORE YOU CLOSE",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Freeze movements** while you count",
+    "Count in **pairs**, then recount gaps",
+    "**Write down** damaged, slow stock"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "right",
+ "theme": "light"
+}

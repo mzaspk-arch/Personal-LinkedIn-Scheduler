@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-15-AM-Designated-Zone-VAT",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "FTA Public Clarification TAXP010 · 2 October 2026",
+ "headline": [
+  "FREE ZONE COMPANY?",
+  "IT DOES NOT MEAN"
+ ],
+ "highlight": "NO VAT",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Our free zone address means no VAT."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Only **Designated Zones** can be outside the UAE for VAT",
+    "Zone status is checked **separately** for VAT, Excise and CT",
+    "Services in a Designated Zone are generally taxed at **5%**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "VAT"
+}

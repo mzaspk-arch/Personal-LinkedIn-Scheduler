@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-19-PM-Dashboard-Hot-Take",
+ "format": "HotTake",
+ "pillar": "DIGITAL TRANSFORMATION",
+ "source": "Management reporting for SME owners",
+ "headline": [
+  "A DASHBOARD NOBODY",
+  "ACTS ON IS"
+ ],
+ "highlight": "DECORATION",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Pick the **few numbers** that drive decisions",
+    "Give each number **one owner**",
+    "Review them **every week**, with actions"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "block",
+ "theme": "light"
+}

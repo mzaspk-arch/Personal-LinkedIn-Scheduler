@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-15-PM-Cloud-Logins-Checklist",
+ "format": "Checklist",
+ "pillar": "SAAS",
+ "source": "Cloud security for SME owners · Shared responsibility",
+ "headline": [
+  "CLOUD APP",
+  "HACKED? LOGINS"
+ ],
+ "highlight": "ARE YOUR JOB",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Turn on **MFA** for all users",
+    "Cut leavers' access **same day**",
+    "Admins on **your own** domain"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "MFA"
+}

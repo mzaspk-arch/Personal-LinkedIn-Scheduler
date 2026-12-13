@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-17-PM-ERP-Year-End-Lock",
+ "format": "Checklist",
+ "pillar": "ERP",
+ "source": "Odoo documentation · Year-end closing",
+ "headline": [
+  "CLOSING THE YEAR",
+  "IN YOUR ERP?"
+ ],
+ "highlight": "LOCK THE PERIOD",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Reconcile banks** to the statement balance",
+    "Review receivables and payables **over 60 days**",
+    "Set a **lock date** so nobody edits closed months"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "classic",
+ "theme": "light"
+}
