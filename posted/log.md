@@ -168,3 +168,4 @@
 | 2026-12-12 AM | 2026-12-12-AM-VAT-Return-28-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7537409459137122304/ |
 | 2026-12-12 PM | 2026-12-12-PM-AI-Bookkeeping-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7537500100755922944/ |
 | 2026-12-14 MORN | 2026-12-14-MORN-QFZP-TP-Cure.png | https://www.linkedin.com/feed/update/urn:li:share:7538096546215510016/ |
+| 2026-12-14 AM | 2026-12-14-AM-Business-Gifts-VAT.png | https://www.linkedin.com/feed/update/urn:li:share:7538134235765809153/ |
