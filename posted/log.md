@@ -170,3 +170,4 @@
 | 2026-12-14 MORN | 2026-12-14-MORN-QFZP-TP-Cure.png | https://www.linkedin.com/feed/update/urn:li:share:7538096546215510016/ |
 | 2026-12-14 AM | 2026-12-14-AM-Business-Gifts-VAT.png | https://www.linkedin.com/feed/update/urn:li:share:7538134235765809153/ |
 | 2026-12-14 PM | 2026-12-14-PM-Donation-Tax-Credit.png | https://www.linkedin.com/feed/update/urn:li:share:7538224829838196736/ |
+| 2026-12-15 MORN | 2026-12-15-MORN-Distribution-Reseller-Test.png | https://www.linkedin.com/feed/update/urn:li:share:7538460321586339840/ |
