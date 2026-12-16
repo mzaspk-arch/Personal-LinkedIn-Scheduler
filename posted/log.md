@@ -174,3 +174,4 @@
 | 2026-12-15 AM | 2026-12-15-AM-Designated-Zone-VAT.png | https://www.linkedin.com/feed/update/urn:li:share:7538496631080493057/ |
 | 2026-12-15 NEWS | 2026-12-15-NEWS-Kuwait-Cash-Payment-Ban.png | https://www.linkedin.com/feed/update/urn:li:share:7538540483866701824/ |
 | 2026-12-15 PM | 2026-12-15-PM-Cloud-Logins-Checklist.png | https://www.linkedin.com/feed/update/urn:li:share:7538587178273165314/ |
+| 2026-12-16 MORN | 2026-12-16-MORN-E-Invoicing-Exclusions.png | https://www.linkedin.com/feed/update/urn:li:share:7538821490532745216/ |
