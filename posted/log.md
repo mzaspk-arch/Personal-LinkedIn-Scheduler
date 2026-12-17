@@ -177,3 +177,4 @@
 | 2026-12-16 MORN | 2026-12-16-MORN-E-Invoicing-Exclusions.png | https://www.linkedin.com/feed/update/urn:li:share:7538821490532745216/ |
 | 2026-12-16 AM | 2026-12-16-AM-Year-End-Stock-Count.png | https://www.linkedin.com/feed/update/urn:li:share:7538858978651348992/ |
 | 2026-12-17 MORN | 2026-12-17-MORN-Exempt-Foreign-Subsidiaries.png | https://www.linkedin.com/feed/update/urn:li:share:7539183801420320768/ |
+| 2026-12-17 AM | 2026-12-17-AM-VAT-Cash-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7539221404320161794/ |
