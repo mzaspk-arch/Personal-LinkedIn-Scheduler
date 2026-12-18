@@ -1,0 +1,28 @@
+**Your company accounts in PDF won't satisfy the FBR.**
+
+On 17 December 2026 the FBR issued S.R.O. 2394(I)/2026, amending Rule 73 of the Income Tax Rules, 2002.
+
+Companies must now file the financial statements that go with their return in an electronically readable format.
+
+It applies from tax year 2026 onwards.
+
+**Key points:**
+▶ **Where:** through IRIS only.
+▶ **Format:** structured data. The law gives CSV, XLSX, XML, XBRL and JSON as examples.
+▶ **Not accepted:** PDFs, scanned images and photographs.
+▶ **Specifications:** the FBR sets the fields and validation rules, and they may differ by class of company.
+▶ **Proof:** IRIS issues an acknowledgement with a unique reference number. That is your evidence of filing.
+
+Timing matters. Companies with a tax year ending between 1 January and 30 June must file by 31 December.
+
+✅ Check IRIS and the FBR website for the specifications that apply to your company.
+
+✅ Ask your auditor for the final accounts in a structured file, then match every figure to the signed copy.
+
+Source: https://download1.fbr.gov.pk/SROs/2026121713124523992SRO2394.pdf
+
+Can your accounting system export your accounts as structured data today?
+
+General information, not tax advice.
+
+#PakistanTax #FBR #SMEsPakistan #CFO #DigitalTransformation

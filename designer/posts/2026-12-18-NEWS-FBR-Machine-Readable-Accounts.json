@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-18-NEWS-FBR-Machine-Readable-Accounts",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Just released · FBR S.R.O. 2394(I)/2026 · 17 Dec 2026",
+ "headline": [
+  "FILING A COMPANY",
+  "RETURN? THE FBR"
+ ],
+ "highlight": "WON'T TAKE A PDF",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Who:** companies, tax year 2026 onwards",
+    "**What:** accounts filed with the return, through **IRIS only**",
+    "**Format:** data a system can read, such as XLSX, CSV, XML or XBRL",
+    "**Specs:** set by the FBR; may differ by class of company",
+    "**Proof:** IRIS receipt with a unique reference number"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "June year-end? Your return is due 31 December."
+  }
+ ],
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "SRO",
+ "disclaimer": true
+}
