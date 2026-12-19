@@ -184,3 +184,4 @@
 | 2026-12-18 PM | 2026-12-18-PM-Withholding-Statement-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7539675796341403648/ |
 | 2026-12-19 MORN | 2026-12-19-MORN-Tax-Group-Loan-Impairment.png | https://www.linkedin.com/feed/update/urn:li:share:7539908477989707777/ |
 | 2026-12-19 AM | 2026-12-19-AM-No-Profit-Still-File.png | https://www.linkedin.com/feed/update/urn:li:share:7539946218634760193/ |
+| 2026-12-19 PM | 2026-12-19-PM-Dashboard-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7540036789500112896/ |
