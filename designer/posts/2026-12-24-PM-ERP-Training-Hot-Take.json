@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-24-PM-ERP-Training-Hot-Take",
+ "format": "HotTake",
+ "pillar": "ERP",
+ "source": "Opinion · ERP adoption for SME owners",
+ "headline": [
+  "ONE TRAINING DAY",
+  "IS NOT"
+ ],
+ "highlight": "ERP ADOPTION",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "People forget what they **don't use**",
+    "Train by **job**, on your own data",
+    "Real questions come in **month one**"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "OPINION"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-21-PM-Company-Return-31-December",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Sections 118, 119 and 182",
+ "headline": [
+  "JUNE YEAR-END?",
+  "COMPANY RETURN"
+ ],
+ "highlight": "DUE 31 DECEMBER",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Accounts as **data files**, not scans",
+    "Extension? Apply **by the due date**",
+    "More time to file is **not** more time to pay",
+    "Late? Penalty from **PKR 50,000**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "edge",
+ "theme": "light",
+ "kicker": "31 DEC"
+}

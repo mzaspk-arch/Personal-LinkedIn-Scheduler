@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-22-AM-Family-Foundation-Deadline",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "FTA Family Foundations guide · Corporate Tax Law Article 17",
+ "headline": [
+  "FAMILY FOUNDATION?",
+  "TAX TRANSPARENCY"
+ ],
+ "highlight": "IS NOT AUTOMATIC",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "A family foundation never pays Corporate Tax."
+  },
+  {
+   "type": "list",
+   "items": [
+    "A foundation with legal personality is **taxable** until the FTA approves",
+    "For 2026, apply **before 31 December**",
+    "Hold and invest only: **no business** activity",
+    "Then confirm to the FTA **every year**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "dark"
+}

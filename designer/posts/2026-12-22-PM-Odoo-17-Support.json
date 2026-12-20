@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-22-PM-Odoo-17-Support",
+ "format": "Checklist",
+ "pillar": "ERP",
+ "source": "Odoo documentation · Standard and extended support",
+ "headline": [
+  "STILL ON ODOO 17?",
+  "STANDARD SUPPORT"
+ ],
+ "highlight": "HAS ENDED",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Each major version gets **3 years** of standard support",
+    "Extended support costs **extra**",
+    "List every **custom module** before you upgrade",
+    "Test on a **copy** of your database first"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "block",
+ "theme": "dark"
+}

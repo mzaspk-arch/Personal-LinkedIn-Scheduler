@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-23-AM-Gratuity-Year-End",
+ "format": "Checklist",
+ "pillar": "FINANCE",
+ "source": "UAE Labour Law · Decree-Law 33 of 2021 · Articles 51, 53",
+ "headline": [
+  "CLOSING YOUR BOOKS?",
+  "UPDATE THE GRATUITY"
+ ],
+ "highlight": "YOU OWE STAFF",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Years 1 to 5:** 21 days' basic wage per year",
+    "**After year 5:** 30 days' basic wage per year",
+    "**Cap:** two years' wage in total",
+    "**Exclude** days of unpaid absence",
+    "**Leavers:** pay within **14 days** of contract end"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "classic",
+ "theme": "light"
+}

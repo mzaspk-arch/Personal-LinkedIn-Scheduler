@@ -1,0 +1,24 @@
+**One training day is not ERP adoption.**
+
+The usual plan: the system goes live, everyone sits in a room for a day, and the project is closed.
+
+A few weeks later, people are back in Excel.
+
+I don't think that is a people problem. It is a training plan problem.
+
+**Why one day fails:**
+▶ **Memory:** people forget what they don't use. A screen seen once is gone by the following week.
+▶ **Relevance:** a storekeeper does not need the accounting menu. Train by job, on your own products and customers.
+▶ **Timing:** real questions come in month one, when a return, a discount or a wrong invoice appears.
+
+Spread the same training hours over the first month and you will usually get more from them.
+
+✅ Pick one strong user per department as the first person to ask.
+
+✅ Book short weekly sessions for month one, built around real questions.
+
+You already paid for the software. Training is what makes it worth the money.
+
+Agree or disagree?
+
+#ERP #Odoo #DigitalTransformation

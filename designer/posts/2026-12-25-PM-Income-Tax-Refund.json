@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-25-PM-Income-Tax-Refund",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Sections 170 and 171",
+ "headline": [
+  "PAID TOO MUCH TAX?",
+  "REFUND CLAIMS HAVE"
+ ],
+ "highlight": "A 3-YEAR LIMIT",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Apply** within 3 years of assessment or payment (the later)",
+    "**Decision:** written order due in **60 days**",
+    "**No order?** You can appeal",
+    "**Paid late?** Compensation starts after **3 months** of waiting"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "light",
+ "kicker": "3"
+}

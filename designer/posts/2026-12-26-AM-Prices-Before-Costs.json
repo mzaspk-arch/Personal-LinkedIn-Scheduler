@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-26-AM-Prices-Before-Costs",
+ "format": "HotTake",
+ "pillar": "STRATEGY",
+ "source": "Opinion · Pricing for UAE SME owners",
+ "headline": [
+  "REVIEW YOUR PRICES",
+  "BEFORE YOU"
+ ],
+ "highlight": "CUT YOUR COSTS",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "At a **10% margin**, a **1%** price rise lifts profit by **10%** if volume holds",
+    "Cost cuts can hurt **service**",
+    "Old prices hide **new costs**"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "block",
+ "theme": "dark"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-26-PM-Supplier-Bank-Details",
+ "format": "Checklist",
+ "pillar": "DIGITAL TRANSFORMATION",
+ "source": "FBI guidance · Business email compromise",
+ "headline": [
+  "SUPPLIER CHANGED",
+  "BANK DETAILS?"
+ ],
+ "highlight": "CALL BEFORE YOU PAY",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Call the number **already on file**, not the one in the email",
+    "One person edits details, **another** one approves the change",
+    "Treat **“urgent”** as a warning sign",
+    "Paid a fraudster? Call your **bank** at once"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "right",
+ "theme": "dark"
+}

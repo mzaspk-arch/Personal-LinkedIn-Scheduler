@@ -1,0 +1,24 @@
+**Still on Odoo 17? Standard support has ended.**
+
+Your system will not stop working tomorrow. That is why this is easy to ignore.
+
+Odoo gives each major version three years of standard support. Odoo 17 came out in November 2023, and its documentation set the end at September 2026.
+
+Standard support is what covers the helpdesk, bug fixes and security updates.
+
+**Your options:**
+▶ **Upgrade:** Odoo 18 is covered until September 2027 and Odoo 19 until September 2028, as planned by Odoo.
+▶ **Extended support:** available after the three years, for an extra fee.
+▶ **Do nothing:** the cheapest choice today, and the riskiest one later.
+
+Custom modules usually decide how hard an upgrade is. Some may no longer be needed at all.
+
+✅ List every custom module, who uses it and whether standard Odoo now does the job.
+
+✅ Test the upgrade on a copy of your database before you touch the live one.
+
+Source: https://www.odoo.com/documentation/master/administration/standard_extended_support.html
+
+Which Odoo version is your business running today?
+
+#Odoo #ERP #DigitalTransformation

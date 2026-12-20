@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-21-AM-Tax-Group-Deadline",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "FTA Tax Groups guide · Nov 2026 · CT Law Article 40",
+ "headline": [
+  "WANT ONE CT RETURN",
+  "FOR 2026? APPLY"
+ ],
+ "highlight": "BEFORE 31 DECEMBER",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Ownership:** parent holds at least **95%** of each subsidiary",
+    "**Same** year-end, same standards",
+    "**Not allowed:** exempt persons or qualifying free zone persons",
+    "**Trade-off:** one **AED 375,000** band and joint liability for tax"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "95%"
+}

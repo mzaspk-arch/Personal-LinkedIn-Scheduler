@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-23-PM-Remittance-5-Million",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Section 111(4) · as at June 2026",
+ "headline": [
+  "SENDING MONEY HOME?",
+  "THE TAX SHIELD STOPS"
+ ],
+ "highlight": "AT PKR 5 MILLION",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Remittances are never questioned."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Covered:** up to **PKR 5 million** in a tax year",
+    "Use **banking channels** and get the bank's encashment **certificate**",
+    "Above the limit, keep proof of **where the money came from**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "5M"
+}

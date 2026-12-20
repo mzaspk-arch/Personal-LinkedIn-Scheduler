@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-25-AM-Sweetened-Drinks-Certificate",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Cabinet Decision No. 197 of 2025 · FTA guidance",
+ "headline": [
+  "IMPORT SWEET DRINKS?",
+  "NO CERTIFICATE MEANS"
+ ],
+ "highlight": "THE TOP TAX RATE",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**8g+ sugar per 100ml:** AED 1.09 a litre",
+    "**5g to under 8g:** AED 0.79 a litre",
+    "**Under 5g:** AED 0",
+    "**No certificate?** Treated as high-sugar",
+    "**December return:** due **15 January 2027**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "dark"
+}
