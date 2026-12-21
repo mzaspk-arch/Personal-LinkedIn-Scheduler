@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-21-NEWS-UAE-E-Invoicing-New-Exclusions",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Just released · MoF Decision No. 269 of 2026 · 21 Dec 2026",
+ "headline": [
+  "UAE E-INVOICING:",
+  "THREE NEW"
+ ],
+ "highlight": "EXCLUSIONS",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Board members:** duties for the board or its committees, public or private",
+    "**Small imports:** via a VAT-registered Goods Import Agent, customs value up to **AED 1,000**",
+    "**Time limit:** goods cleared by customs by **30 June 2027**",
+    "**Individuals** not taxable for VAT: their business transactions added"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "All excluded from e-invoice exchange and reporting."
+  }
+ ],
+ "layout": "right",
+ "theme": "dark",
+ "disclaimer": true
+}

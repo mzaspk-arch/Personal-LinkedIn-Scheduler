@@ -1,0 +1,27 @@
+**Three more transactions just left the UAE e-invoicing net.**
+
+The Ministry of Finance announced Ministerial Decision No. 269 of 2026 today, 21 December 2026.
+
+It amends Ministerial Decision No. 243 of 2025 on the Electronic Invoicing System.
+
+The change: more business transactions are now excluded from e-invoice exchange and reporting.
+
+**What is newly excluded:**
+▶ **Board members:** duties performed for a board or any of its committees, in a government entity or a private company.
+▶ **Small imports:** goods imported through a VAT-registered Goods Import Agent, with a customs value of no more than AED 1,000.
+▶ **Time limit:** the import exclusion applies only to goods cleared by customs by 30 June 2027.
+▶ **Individuals:** business transactions by natural persons who are not Taxable Persons for VAT are now addressed explicitly.
+
+These join the existing exclusions, such as sovereign government activities and exempt or zero-rated financial services.
+
+✅ Update your e-invoicing scope list and the transaction mapping you share with your service provider.
+
+✅ Read the full decision on the Ministry of Finance website before you change any system setting.
+
+Source: https://mof.gov.ae/en/news/ministry-of-finance-issues-a-decision-to-introduce-amendments-to-the-electronic-invoicing-system-provisions-to-address-specific-business-scenarios/
+
+Does your e-invoicing scope cover board fees or small imports today?
+
+General information, not tax advice.
+
+#UAEVAT #SMEsUAE #UAEBusiness #FTA #DigitalTransformation
