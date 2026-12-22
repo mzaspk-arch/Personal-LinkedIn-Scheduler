@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-22-NEWS-FBR-E-Invoice-Integrator-Rules",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Just released · FBR STGO No. 46 of 2026 · 18 Dec 2026",
+ "headline": [
+  "YOUR E-INVOICE",
+  "INTEGRATOR NOW"
+ ],
+ "highlight": "HAS HARD RULES",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Hosting:** servers, cloud, backups and DR sites in Pakistan only",
+    "**Service:** 99.9% availability, average processing within 800 ms",
+    "**Security:** ISO/IEC 27001, MFA, critical fixes within 30 days",
+    "**Breaches:** reported to FBR within 48 hours",
+    "**Licence lost:** clients migrate within 90 days"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Ask your integrator for proof now."
+  }
+ ],
+ "layout": "ghost",
+ "kicker": "48H",
+ "theme": "light",
+ "disclaimer": true
+}
