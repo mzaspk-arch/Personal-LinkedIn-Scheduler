@@ -190,3 +190,4 @@
 | 2026-12-21 NEWS | 2026-12-21-NEWS-UAE-E-Invoicing-New-Exclusions.png | https://www.linkedin.com/feed/update/urn:li:share:7540819344834908162/ |
 | 2026-12-22 AM | 2026-12-22-AM-Family-Foundation-Deadline.png | https://www.linkedin.com/feed/update/urn:li:share:7541033316603367425/ |
 | 2026-12-22 NEWS | 2026-12-22-NEWS-FBR-E-Invoice-Integrator-Rules.png | https://www.linkedin.com/feed/update/urn:li:share:7541077269356814337/ |
+| 2026-12-22 PM | 2026-12-22-PM-Odoo-17-Support.png | https://www.linkedin.com/feed/update/urn:li:share:7541125299976146944/ |
