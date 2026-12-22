@@ -189,3 +189,4 @@
 | 2026-12-21 PM | 2026-12-21-PM-Company-Return-31-December.png | https://www.linkedin.com/feed/update/urn:li:share:7540761597120503808/ |
 | 2026-12-21 NEWS | 2026-12-21-NEWS-UAE-E-Invoicing-New-Exclusions.png | https://www.linkedin.com/feed/update/urn:li:share:7540819344834908162/ |
 | 2026-12-22 AM | 2026-12-22-AM-Family-Foundation-Deadline.png | https://www.linkedin.com/feed/update/urn:li:share:7541033316603367425/ |
+| 2026-12-22 NEWS | 2026-12-22-NEWS-FBR-E-Invoice-Integrator-Rules.png | https://www.linkedin.com/feed/update/urn:li:share:7541077269356814337/ |
