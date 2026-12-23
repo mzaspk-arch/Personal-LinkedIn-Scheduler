@@ -192,3 +192,4 @@
 | 2026-12-22 NEWS | 2026-12-22-NEWS-FBR-E-Invoice-Integrator-Rules.png | https://www.linkedin.com/feed/update/urn:li:share:7541077269356814337/ |
 | 2026-12-22 PM | 2026-12-22-PM-Odoo-17-Support.png | https://www.linkedin.com/feed/update/urn:li:share:7541125299976146944/ |
 | 2026-12-23 AM | 2026-12-23-AM-Gratuity-Year-End.png | https://www.linkedin.com/feed/update/urn:li:share:7541395794851938304/ |
+| 2026-12-23 PM | 2026-12-23-PM-Remittance-5-Million.png | https://www.linkedin.com/feed/update/urn:li:share:7541486424756412416/ |
