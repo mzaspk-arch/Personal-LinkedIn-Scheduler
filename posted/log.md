@@ -194,3 +194,4 @@
 | 2026-12-23 AM | 2026-12-23-AM-Gratuity-Year-End.png | https://www.linkedin.com/feed/update/urn:li:share:7541395794851938304/ |
 | 2026-12-23 PM | 2026-12-23-PM-Remittance-5-Million.png | https://www.linkedin.com/feed/update/urn:li:share:7541486424756412416/ |
 | 2026-12-24 AM | 2026-12-24-AM-Owner-Pay-Market-Value.png | https://www.linkedin.com/feed/update/urn:li:share:7541758187910234112/ |
+| 2026-12-24 PM | 2026-12-24-PM-ERP-Training-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7541848735560155136/ |
