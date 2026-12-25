@@ -197,3 +197,4 @@
 | 2026-12-24 PM | 2026-12-24-PM-ERP-Training-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7541848735560155136/ |
 | 2026-12-25 AM | 2026-12-25-AM-Sweetened-Drinks-Certificate.png | https://www.linkedin.com/feed/update/urn:li:share:7542120572760186880/ |
 | 2026-12-25 PM | 2026-12-25-PM-Income-Tax-Refund.png | https://www.linkedin.com/feed/update/urn:li:share:7542211056736268288/ |
+| 2026-12-25 NEWS | 2026-12-25-NEWS-UAE-Zero-Rated-Medical-Products.png | https://www.linkedin.com/feed/update/urn:li:share:7542270222423064576/ |
