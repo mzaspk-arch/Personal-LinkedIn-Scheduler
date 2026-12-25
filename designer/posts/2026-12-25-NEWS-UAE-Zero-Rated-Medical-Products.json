@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-25-NEWS-UAE-Zero-Rated-Medical-Products",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Just released · MoF: new Cabinet Decision · 25 Dec 2026",
+ "headline": ["0% VAT ON MEDICINES:", "NEW RULE LINKED TO"],
+ "highlight": "EDE APPROVALS",
+ "blocks": [
+  {"type": "list", "items": [
+   "**Replaces:** Cabinet Decision No. 56 of 2017",
+   "**0% applies to:** supply or import of Medical Products that meet the regulatory requirements",
+   "**Key test:** import permit or approval from the Emirates Drug Establishment",
+   "**Not 0%:** cosmetics, dietary supplements, products with no medical effect",
+   "**Effective:** 1 October 2026"
+  ]},
+  {"type": "closing", "text": "Check your zero-rated lines now."}
+ ],
+ "layout": "edge",
+ "kicker": "0%",
+ "theme": "light",
+ "disclaimer": true
+}
