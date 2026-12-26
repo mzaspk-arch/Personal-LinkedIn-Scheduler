@@ -199,3 +199,4 @@
 | 2026-12-25 PM | 2026-12-25-PM-Income-Tax-Refund.png | https://www.linkedin.com/feed/update/urn:li:share:7542211056736268288/ |
 | 2026-12-25 NEWS | 2026-12-25-NEWS-UAE-Zero-Rated-Medical-Products.png | https://www.linkedin.com/feed/update/urn:li:share:7542270222423064576/ |
 | 2026-12-26 AM | 2026-12-26-AM-Prices-Before-Costs.png | https://www.linkedin.com/feed/update/urn:li:share:7542482885262327808/ |
+| 2026-12-26 PM | 2026-12-26-PM-Supplier-Bank-Details.png | https://www.linkedin.com/feed/update/urn:li:share:7542573456282959872/ |
