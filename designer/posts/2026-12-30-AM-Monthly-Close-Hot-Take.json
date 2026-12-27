@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-30-AM-Monthly-Close-Hot-Take",
+ "format": "HotTake",
+ "pillar": "FINANCE",
+ "source": "Opinion · CFO practice for UAE SMEs",
+ "headline": [
+  "CLOSE YOUR BOOKS",
+  "EVERY MONTH, NOT"
+ ],
+ "highlight": "ONLY IN DECEMBER",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Errors are **easier to fix** while fresh",
+    "Your **VAT return** needs clean numbers",
+    "You decide on **real data**, not guesses"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "right",
+ "theme": "dark"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-31-PM-Automate-First-Hot-Take",
+ "format": "HotTake",
+ "pillar": "SAAS",
+ "source": "Opinion · Automation for SME owners",
+ "headline": [
+  "AUTOMATE FIRST.",
+  "BUY SOFTWARE"
+ ],
+ "highlight": "SECOND",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "Most tools do **more than you use**",
+    "One quick win **proves the value**",
+    "You learn what you **really need**"
+   ]
+  },
+  {
+   "type": "closing",
+   "text": "Agree or disagree?"
+  }
+ ],
+ "disclaimer": false,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "OPINION"
+}

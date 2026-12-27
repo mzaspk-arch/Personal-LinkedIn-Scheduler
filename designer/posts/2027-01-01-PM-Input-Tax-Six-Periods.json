@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-PM-Input-Tax-Six-Periods",
+ "format": "Checklist",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Sales Tax Act 1990 · Section 7 · as at June 2026",
+ "headline": [
+  "MISSED AN INPUT",
+  "TAX CLAIM? YOU HAVE"
+ ],
+ "highlight": "SIX MORE RETURNS",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Claim** it in any of the next **6** tax periods",
+    "**Invoice:** in your name, with your STRN",
+    "**Supplier** must declare the sale",
+    "**After 6 periods**, the claim is lost"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "right",
+ "theme": "light"
+}

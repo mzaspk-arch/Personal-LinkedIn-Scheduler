@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-29-PM-Staff-Exit-Access",
+ "format": "Checklist",
+ "pillar": "DIGITAL TRANSFORMATION",
+ "source": "Access control for SME owners · Staff exits",
+ "headline": [
+  "STAFF LEAVING?",
+  "CLOSE ACCESS ON"
+ ],
+ "highlight": "THEIR LAST DAY",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Disable** email, ERP and banking logins",
+    "**Transfer** files and shared drives to a manager",
+    "**Change** shared passwords they knew",
+    "**Collect** laptops, phones and access cards"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "block",
+ "theme": "light"
+}

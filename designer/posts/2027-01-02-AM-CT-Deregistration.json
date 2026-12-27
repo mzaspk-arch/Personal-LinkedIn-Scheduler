@@ -1,0 +1,29 @@
+{
+ "id": "2027-01-02-AM-CT-Deregistration",
+ "format": "MythVsFact",
+ "pillar": "TAX • UAE",
+ "source": "CT Law Art. 52 · FTA Decision 6/2023 · Cabinet Decision 75/2023",
+ "headline": [
+  "CLOSING A COMPANY?",
+  "DEREGISTER FOR"
+ ],
+ "highlight": "CORPORATE TAX",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Corporate Tax ends with the licence."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Deregister** within **3 months** of closing",
+    "File the **final return** and pay all tax first",
+    "**Late:** AED **1,000** a month, max AED **10,000**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "3"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-31-AM-Accounting-Standards",
+ "format": "Checklist",
+ "pillar": "FINANCE",
+ "source": "Ministerial Decision No. 114 of 2023 · Corporate Tax",
+ "headline": [
+  "WHICH ACCOUNTING",
+  "STANDARD FITS"
+ ],
+ "highlight": "YOUR 2027 BOOKS?",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Revenue above AED 50m:** full IFRS",
+    "**AED 50m or less:** IFRS for SMEs allowed",
+    "**Under AED 3m:** cash basis allowed",
+    "**Taxable income** starts from these accounts"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "light"
+}

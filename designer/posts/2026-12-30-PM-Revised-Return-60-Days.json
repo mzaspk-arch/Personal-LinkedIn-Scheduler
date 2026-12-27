@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-30-PM-Revised-Return-60-Days",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Section 114(6) and (6A)",
+ "headline": [
+  "MISTAKE IN YOUR",
+  "TAX RETURN?"
+ ],
+ "highlight": "YOU CAN REVISE IT",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "Once filed, a return can't be fixed."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Within 60 days:** revise without approval",
+    "**Later:** no reply in 60 days means approved",
+    "**Before a notice:** pay up, avoid the penalty"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "dark",
+ "kicker": "60"
+}

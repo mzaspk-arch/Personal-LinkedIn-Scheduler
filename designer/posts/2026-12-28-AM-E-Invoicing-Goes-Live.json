@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-28-AM-E-Invoicing-Goes-Live",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "MD No. 244 of 2025 · amended by MD No. 66 of 2026",
+ "headline": [
+  "UAE E-INVOICING",
+  "STARTS"
+ ],
+ "highlight": "THIS FRIDAY",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "For businesses with revenue of **AED 50m or more**."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Revenue test:** gross income in your latest accounting period",
+    "**Check** your provider (ASP) is connected and tested",
+    "**Train** the team that raises sales invoices",
+    "**Below AED 50m?** Appoint a provider by **31 March 2027**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "edge",
+ "theme": "dark",
+ "kicker": "1 JAN"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-AM-UAE-Tax-Dates-2027",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "MD No. 244 of 2025 (amended) · CT Law Articles 48 and 53",
+ "headline": [
+  "YOUR 2027",
+  "UAE TAX DATES"
+ ],
+ "highlight": "START TODAY",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**1 Jan:** e-invoicing for revenue of **AED 50m+**",
+    "**31 Mar:** smaller firms appoint an e-invoicing provider",
+    "**1 Jul:** e-invoicing for firms **below AED 50m**",
+    "**30 Sep:** CT return and payment for **2026**"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "block",
+ "theme": "dark"
+}

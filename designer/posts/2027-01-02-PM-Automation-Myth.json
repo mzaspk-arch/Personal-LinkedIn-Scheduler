@@ -1,0 +1,28 @@
+{
+ "id": "2027-01-02-PM-Automation-Myth",
+ "format": "MythVsFact",
+ "pillar": "ERP",
+ "source": "Accounting automation for SME owners",
+ "headline": [
+  "AUTOMATION IS NOT",
+  "ONLY FOR"
+ ],
+ "highlight": "BIG COMPANIES",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "We're too small to automate."
+  },
+  {
+   "type": "list",
+   "items": [
+    "**Recurring invoices** go out on time by themselves",
+    "**Bank rules** match routine transactions",
+    "**Payment reminders** chase customers for you"
+   ]
+  }
+ ],
+ "disclaimer": false,
+ "layout": "classic",
+ "theme": "dark"
+}

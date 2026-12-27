@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-29-AM-Cash-Input-VAT",
+ "format": "Checklist",
+ "pillar": "TAX • UAE",
+ "source": "Ministerial Decision No. 256 of 2026 · From 1 January 2027",
+ "headline": [
+  "PAYING SUPPLIERS",
+  "IN CASH?"
+ ],
+ "highlight": "INPUT VAT AT RISK",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    "**Per supply:** no input VAT above **AED 100,000** paid in cash",
+    "**12-month cap:** AED **1 million** paid in cash",
+    "**Cash** means any payment a bank can't verify",
+    "**Splitting** invoices to stay under is not allowed"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "classic",
+ "theme": "dark"
+}

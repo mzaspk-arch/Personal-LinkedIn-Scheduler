@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-28-PM-Business-Loss-6-Years",
+ "format": "MythVsFact",
+ "pillar": "TAX • PAKISTAN",
+ "source": "Income Tax Ordinance 2001 · Sections 56 and 57",
+ "headline": [
+  "A LOSS YEAR",
+  "CAN STILL"
+ ],
+ "highlight": "CUT FUTURE TAX",
+ "blocks": [
+  {
+   "type": "myth",
+   "text": "A business loss is simply lost."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Carry it forward for up to **6 tax years**",
+    "It offsets **business income**, not salary",
+    "Unused **depreciation** has no time limit"
+   ]
+  }
+ ],
+ "disclaimer": true,
+ "layout": "ghost",
+ "theme": "light",
+ "kicker": "6"
+}
