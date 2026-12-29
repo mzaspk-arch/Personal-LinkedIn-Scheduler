@@ -202,3 +202,4 @@
 | 2026-12-26 PM | 2026-12-26-PM-Supplier-Bank-Details.png | https://www.linkedin.com/feed/update/urn:li:share:7542573456282959872/ |
 | 2026-12-28 AM | 2026-12-28-AM-E-Invoicing-Goes-Live.png | https://www.linkedin.com/feed/update/urn:li:share:7543207676550311936/ |
 | 2026-12-28 PM | 2026-12-28-PM-Business-Loss-6-Years.png | https://www.linkedin.com/feed/update/urn:li:share:7543298384418271232/ |
+| 2026-12-29 AM | 2026-12-29-AM-Cash-Input-VAT.png | https://www.linkedin.com/feed/update/urn:li:share:7543570189909659648/ |
