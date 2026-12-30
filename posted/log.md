@@ -205,3 +205,4 @@
 | 2026-12-29 AM | 2026-12-29-AM-Cash-Input-VAT.png | https://www.linkedin.com/feed/update/urn:li:share:7543570189909659648/ |
 | 2026-12-29 PM | 2026-12-29-PM-Staff-Exit-Access.png | https://www.linkedin.com/feed/update/urn:li:share:7543660704113770496/ |
 | 2026-12-30 AM | 2026-12-30-AM-Monthly-Close-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7543932409549889536/ |
+| 2026-12-30 PM | 2026-12-30-PM-Revised-Return-60-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7544023096156905491/ |
