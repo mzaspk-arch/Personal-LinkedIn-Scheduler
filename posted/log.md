@@ -208,3 +208,4 @@
 | 2026-12-30 PM | 2026-12-30-PM-Revised-Return-60-Days.png | https://www.linkedin.com/feed/update/urn:li:share:7544023096156905491/ |
 | 2026-12-31 AM | 2026-12-31-AM-Accounting-Standards.png | https://www.linkedin.com/feed/update/urn:li:share:7544294861274009600/ |
 | 2026-12-31 PM | 2026-12-31-PM-Automate-First-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7544385414069903361/ |
+| 2027-01-01 AM | 2027-01-01-AM-UAE-Tax-Dates-2027.png | https://www.linkedin.com/feed/update/urn:li:share:7544657360774934528/ |
