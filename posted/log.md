@@ -209,3 +209,4 @@
 | 2026-12-31 AM | 2026-12-31-AM-Accounting-Standards.png | https://www.linkedin.com/feed/update/urn:li:share:7544294861274009600/ |
 | 2026-12-31 PM | 2026-12-31-PM-Automate-First-Hot-Take.png | https://www.linkedin.com/feed/update/urn:li:share:7544385414069903361/ |
 | 2027-01-01 AM | 2027-01-01-AM-UAE-Tax-Dates-2027.png | https://www.linkedin.com/feed/update/urn:li:share:7544657360774934528/ |
+| 2027-01-01 PM | 2027-01-01-PM-Input-Tax-Six-Periods.png | https://www.linkedin.com/feed/update/urn:li:share:7544747914636623872/ |
