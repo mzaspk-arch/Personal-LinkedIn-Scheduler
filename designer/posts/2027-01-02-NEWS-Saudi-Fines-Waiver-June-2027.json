@@ -1,0 +1,20 @@
+{
+ "id": "2027-01-02-NEWS-Saudi-Fines-Waiver-June-2027",
+ "format": "Checklist",
+ "pillar": "TAX • GCC",
+ "source": "Just released · ZATCA: Minister of Finance decision · 1 Jan 2027",
+ "headline": ["SAUDI TAX FINES", "WAIVER EXTENDED TO"],
+ "highlight": "30 JUNE 2027",
+ "blocks": [
+  {"type": "list", "items": [
+   "**Covers:** late registration, late payment and late filing fines under all tax laws, plus VAT return correction fines",
+   "**Conditions:** be registered, file all due returns, pay the full principal tax or request instalments during the initiative",
+   "**Not covered:** tax evasion fines, VAT Law Article 45 fines, fines already paid",
+   "**Warning:** any later extension will not cover returns due after 31 Dec 2026"
+  ]},
+  {"type": "closing", "text": "Clear old returns before 30 June."}
+ ],
+ "layout": "block",
+ "theme": "light",
+ "disclaimer": true
+}
