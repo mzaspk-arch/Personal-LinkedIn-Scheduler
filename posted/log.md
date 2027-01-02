@@ -212,3 +212,4 @@
 | 2027-01-01 PM | 2027-01-01-PM-Input-Tax-Six-Periods.png | https://www.linkedin.com/feed/update/urn:li:share:7544747914636623872/ |
 | 2027-01-02 AM | 2027-01-02-AM-CT-Deregistration.png | https://www.linkedin.com/feed/update/urn:li:share:7545021035037941760/ |
 | 2027-01-02 NEWS | 2027-01-02-NEWS-Saudi-Fines-Waiver-June-2027.png | https://www.linkedin.com/feed/update/urn:li:share:7545062292078346240/ |
+| 2027-01-02 PM | 2027-01-02-PM-Automation-Myth.png | https://www.linkedin.com/feed/update/urn:li:share:7545110332436819968/ |
